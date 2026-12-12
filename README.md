@@ -1,6 +1,6 @@
 # Luna Lucia
 
-PWA per una sciamana e lettrice di tarocchi (nome provvisorio dell'app: Tamburo di Luna).
+PWA per una sciamana e lettrice di tarocchi.
 
 - `index.html`: tutta l'app (cielo animato, tre carte, ascolto, respiro col tamburo, prenotazione)
 - `manifest.webmanifest`, `sw.js`, `icon.svg`: installazione sulla schermata Home e uso offline
